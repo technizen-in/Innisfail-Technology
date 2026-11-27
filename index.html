@@ -1,0 +1,1876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Innisfail Technology | Computer Services & IT Support</title>
+
+<style>
+:root{
+  --navy:#071525;
+  --blue:#1264a3;
+  --cyan:#18a9d8;
+  --light:#f4f8fb;
+  --white:#ffffff;
+  --text:#1d2a35;
+  --muted:#687782;
+  --line:#dce7ed;
+  --dark:#0b1724;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:#fff;
+  line-height:1.6;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+img{
+  width:100%;
+  display:block;
+}
+
+.container{
+  width:min(1180px,92%);
+  margin:auto;
+}
+
+/* TOP BAR */
+.topbar{
+  background:#04101d;
+  color:#b9cad7;
+  font-size:13px;
+  padding:9px 0;
+}
+
+.topbar-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.topbar a{
+  color:#69d5f3;
+}
+
+/* NAV */
+nav{
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid var(--line);
+  box-shadow:0 3px 15px rgba(0,0,0,.04);
+}
+
+.nav-inner{
+  min-height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo-icon{
+  width:45px;
+  height:45px;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--blue),var(--cyan));
+  color:white;
+  display:grid;
+  place-items:center;
+  font-size:20px;
+  font-weight:800;
+}
+
+.logo-text strong{
+  display:block;
+  color:var(--navy);
+  font-size:19px;
+}
+
+.logo-text span{
+  display:block;
+  font-size:10px;
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:1.8px;
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+  font-size:13px;
+  font-weight:600;
+}
+
+.nav-links a:hover{
+  color:var(--blue);
+}
+
+.nav-call{
+  background:var(--navy);
+  color:white!important;
+  padding:12px 18px;
+  border-radius:7px;
+}
+
+/* HERO */
+.hero{
+  min-height:680px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  background:
+    linear-gradient(90deg,rgba(4,15,28,.96),rgba(4,15,28,.80),rgba(4,15,28,.42)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.hero:after{
+  content:"";
+  position:absolute;
+  width:480px;
+  height:480px;
+  border:1px solid rgba(36,184,225,.25);
+  border-radius:50%;
+  right:-180px;
+  bottom:-180px;
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  max-width:720px;
+  color:white;
+  padding:100px 0;
+}
+
+.eyebrow{
+  color:#55d1f1;
+  font-size:12px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:3px;
+  margin-bottom:18px;
+}
+
+.hero h1{
+  font-size:clamp(45px,6vw,78px);
+  line-height:1.05;
+  margin-bottom:24px;
+}
+
+.hero h1 span{
+  color:#4bc8ec;
+}
+
+.hero p{
+  max-width:630px;
+  font-size:19px;
+  color:#d4e0e8;
+  margin-bottom:32px;
+}
+
+.hero-buttons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.btn{
+  display:inline-block;
+  padding:14px 22px;
+  border-radius:6px;
+  font-size:12px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  transition:.25s;
+}
+
+.btn-primary{
+  background:var(--cyan);
+  color:#03131f;
+}
+
+.btn-primary:hover{
+  background:#5ed5f2;
+  transform:translateY(-2px);
+}
+
+.btn-outline{
+  border:1px solid rgba(255,255,255,.55);
+  color:white;
+}
+
+.btn-outline:hover{
+  background:white;
+  color:var(--navy);
+}
+
+/* TRUST STRIP */
+.trust{
+  background:white;
+  border-bottom:1px solid var(--line);
+}
+
+.trust-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+}
+
+.trust-item{
+  padding:25px 20px;
+  text-align:center;
+  border-right:1px solid var(--line);
+}
+
+.trust-item:last-child{
+  border-right:0;
+}
+
+.trust-item strong{
+  display:block;
+  color:var(--navy);
+  font-size:15px;
+  margin-bottom:3px;
+}
+
+.trust-item span{
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* ABOUT */
+.about{
+  padding:105px 0;
+  background:var(--light);
+}
+
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+}
+
+.section-label{
+  font-size:11px;
+  font-weight:bold;
+  color:var(--blue);
+  text-transform:uppercase;
+  letter-spacing:2.5px;
+  margin-bottom:13px;
+}
+
+h2{
+  font-size:45px;
+  line-height:1.15;
+  color:var(--navy);
+  margin-bottom:20px;
+}
+
+.about p{
+  color:var(--muted);
+  font-size:16px;
+  margin-bottom:16px;
+}
+
+.about-image{
+  position:relative;
+}
+
+.about-image img{
+  height:450px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+.about-badge{
+  position:absolute;
+  bottom:25px;
+  left:25px;
+  background:white;
+  padding:18px 22px;
+  border-radius:8px;
+  box-shadow:0 10px 35px rgba(0,0,0,.15);
+}
+
+.about-badge strong{
+  display:block;
+  color:var(--navy);
+}
+
+.about-badge span{
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* SERVICES */
+.services{
+  padding:105px 0;
+}
+
+.heading{
+  text-align:center;
+  max-width:700px;
+  margin:0 auto 55px;
+}
+
+.heading p{
+  color:var(--muted);
+}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.service{
+  border:1px solid var(--line);
+  padding:32px 28px;
+  border-radius:10px;
+  background:white;
+  transition:.25s;
+}
+
+.service:hover{
+  transform:translateY(-5px);
+  box-shadow:0 14px 35px rgba(7,21,37,.09);
+  border-color:#b7dceb;
+}
+
+.service-icon{
+  width:50px;
+  height:50px;
+  border-radius:9px;
+  background:#e7f7fc;
+  color:var(--blue);
+  display:grid;
+  place-items:center;
+  font-size:21px;
+  margin-bottom:20px;
+}
+
+.service h3{
+  color:var(--navy);
+  font-size:20px;
+  margin-bottom:9px;
+}
+
+.service p{
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* REPAIR SECTION */
+.repair{
+  padding:100px 0;
+  background:var(--navy);
+  color:white;
+}
+
+.repair-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+}
+
+.repair h2{
+  color:white;
+}
+
+.repair p{
+  color:#b9c8d3;
+  margin-bottom:20px;
+}
+
+.repair-image img{
+  height:490px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+.repair-list{
+  margin:28px 0;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.repair-list div{
+  background:#102536;
+  border:1px solid #1c3a50;
+  padding:14px 15px;
+  border-radius:6px;
+  color:#dce9f0;
+  font-size:13px;
+}
+
+.repair-list div:before{
+  content:"✓";
+  color:#43caec;
+  margin-right:8px;
+}
+
+/* PROCESS */
+.process{
+  padding:100px 0;
+  background:#f7fafc;
+}
+
+.process-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.process-card{
+  position:relative;
+  padding:30px 22px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:9px;
+}
+
+.process-number{
+  color:#80a2b7;
+  font-size:12px;
+  font-weight:bold;
+  margin-bottom:18px;
+}
+
+.process-card h3{
+  color:var(--navy);
+  font-size:18px;
+  margin-bottom:8px;
+}
+
+.process-card p{
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* WHY */
+.why{
+  padding:100px 0;
+}
+
+.why-grid{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:60px;
+  align-items:center;
+}
+
+.why-list{
+  display:grid;
+  gap:14px;
+}
+
+.why-item{
+  display:flex;
+  gap:15px;
+  padding:18px;
+  background:#f4f8fb;
+  border-radius:8px;
+}
+
+.check{
+  width:35px;
+  height:35px;
+  border-radius:50%;
+  background:#dff5fb;
+  color:#087ca5;
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  font-weight:bold;
+}
+
+.why-item strong{
+  display:block;
+  color:var(--navy);
+  margin-bottom:3px;
+}
+
+.why-item span{
+  color:var(--muted);
+  font-size:13px;
+}
+
+.why-image img{
+  height:430px;
+  object-fit:cover;
+  border-radius:12px;
+}
+
+/* CTA */
+.cta{
+  padding:90px 0;
+  background:
+    linear-gradient(100deg,rgba(8,26,42,.96),rgba(8,26,42,.8)),
+    url("https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+  color:white;
+  text-align:center;
+}
+
+.cta h2{
+  color:white;
+}
+
+.cta p{
+  max-width:650px;
+  margin:0 auto 28px;
+  color:#c7d6df;
+}
+
+/* CONTACT */
+.contact{
+  padding:105px 0;
+  background:white;
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:.9fr 1.1fr;
+  gap:55px;
+}
+
+.contact-info{
+  display:grid;
+  gap:18px;
+  margin-top:30px;
+}
+
+.contact-item{
+  display:flex;
+  align-items:flex-start;
+  gap:15px;
+  padding-bottom:17px;
+  border-bottom:1px solid var(--line);
+}
+
+.contact-icon{
+  width:40px;
+  height:40px;
+  border-radius:8px;
+  background:#e8f7fc;
+  color:#087ba3;
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+}
+
+.contact-item strong{
+  display:block;
+  color:var(--navy);
+  margin-bottom:3px;
+}
+
+.contact-item span{
+  color:var(--muted);
+  font-size:14px;
+}
+
+.map{
+  min-height:430px;
+  overflow:hidden;
+  border-radius:10px;
+  border:1px solid var(--line);
+}
+
+.map iframe{
+  width:100%;
+  height:100%;
+  min-height:430px;
+  border:0;
+}
+
+/* TECHNIZEN PROMO */
+.promo{
+  padding:90px 20px;
+  background:linear-gradient(135deg,#111820,#07111c);
+  color:white;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+
+.promo:before{
+  content:"";
+  position:absolute;
+  width:500px;
+  height:500px;
+  border:1px solid rgba(24,169,216,.18);
+  border-radius:50%;
+  left:-220px;
+  top:-280px;
+}
+
+.promo:after{
+  content:"";
+  position:absolute;
+  width:450px;
+  height:450px;
+  border:1px solid rgba(24,169,216,.14);
+  border-radius:50%;
+  right:-220px;
+  bottom:-280px;
+}
+
+.promo-inner{
+  position:relative;
+  z-index:2;
+  max-width:900px;
+  margin:auto;
+}
+
+.promo-tag{
+  color:#4ed0f1;
+  font-size:11px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:3px;
+  margin-bottom:15px;
+}
+
+.promo h2{
+  color:white;
+  font-size:46px;
+  margin-bottom:12px;
+}
+
+.promo h3{
+  color:#68d5f0;
+  font-size:24px;
+  margin-bottom:18px;
+}
+
+.promo p{
+  color:#bac6cf;
+  max-width:720px;
+  margin:0 auto 25px;
+  font-size:14px;
+}
+
+.price{
+  font-size:34px;
+  color:#fff;
+  font-weight:bold;
+  margin:18px 0 25px;
+}
+
+.price small{
+  display:block;
+  font-size:13px;
+  color:#73d7ee;
+  font-weight:normal;
+  margin-top:5px;
+}
+
+.promo-buttons{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.promo-btn{
+  display:inline-block;
+  padding:14px 20px;
+  background:#19a9d7;
+  color:#03131f;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  border-radius:5px;
+}
+
+.promo-btn.secondary{
+  background:transparent;
+  color:#63d0ee;
+  border:1px solid #2585a5;
+}
+
+/* FOOTER */
+footer{
+  background:#040b12;
+  color:#8999a5;
+}
+
+.footer-main{
+  padding:55px 0 45px;
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  gap:40px;
+}
+
+.footer-main h3{
+  color:white;
+  margin-bottom:14px;
+  font-size:18px;
+}
+
+.footer-main p,
+.footer-main a{
+  font-size:13px;
+}
+
+.footer-main a:hover{
+  color:#50cce9;
+}
+
+.footer-bottom{
+  border-top:1px solid #1b2934;
+  padding:28px 0;
+  text-align:center;
+  font-size:12px;
+  color:#71808b;
+}
+
+.footer-bottom a{
+  color:#48c7e7;
+}
+
+/* POPUP */
+.popup-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,8,16,.82);
+  z-index:9999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.popup{
+  width:100%;
+  max-width:570px;
+  background:white;
+  border-radius:12px;
+  padding:42px 38px;
+  text-align:center;
+  box-shadow:0 25px 80px rgba(0,0,0,.4);
+  border-top:4px solid var(--cyan);
+}
+
+.popup-logo{
+  width:52px;
+  height:52px;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--blue),var(--cyan));
+  color:white;
+  display:grid;
+  place-items:center;
+  margin:0 auto 18px;
+  font-weight:bold;
+  font-size:20px;
+}
+
+.popup h2{
+  font-size:30px;
+  margin-bottom:14px;
+}
+
+.popup p{
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:12px;
+}
+
+.popup strong{
+  color:var(--navy);
+}
+
+.popup-btn{
+  display:inline-block;
+  margin-top:14px;
+  padding:13px 23px;
+  background:var(--navy);
+  color:white;
+  border-radius:6px;
+  font-size:12px;
+  font-weight:bold;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  width:57px;
+  height:57px;
+  border-radius:50%;
+  background:#19a9d7;
+  color:#03131f;
+  z-index:500;
+  display:grid;
+  place-items:center;
+  font-size:22px;
+  font-weight:bold;
+  box-shadow:0 8px 28px rgba(0,0,0,.22);
+}
+
+/* RESPONSIVE */
+@media(max-width:950px){
+
+  .nav-links{
+    display:none;
+  }
+
+  .about-grid,
+  .repair-grid,
+  .why-grid,
+  .contact-grid{
+    grid-template-columns:1fr;
+  }
+
+  .services-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .process-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .trust-grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .trust-item:nth-child(2){
+    border-right:0;
+  }
+
+  .repair-image{
+    order:-1;
+  }
+
+  .footer-main{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+@media(max-width:600px){
+
+  .topbar-inner{
+    justify-content:center;
+    text-align:center;
+  }
+
+  .topbar .right{
+    display:none;
+  }
+
+  .hero{
+    min-height:650px;
+  }
+
+  .hero h1{
+    font-size:48px;
+  }
+
+  .hero p{
+    font-size:17px;
+  }
+
+  h2{
+    font-size:37px;
+  }
+
+  .about,
+  .services,
+  .repair,
+  .process,
+  .why,
+  .contact{
+    padding:75px 0;
+  }
+
+  .services-grid,
+  .process-grid,
+  .trust-grid,
+  .footer-main{
+    grid-template-columns:1fr;
+  }
+
+  .trust-item{
+    border-right:0;
+    border-bottom:1px solid var(--line);
+  }
+
+  .trust-item:last-child{
+    border-bottom:0;
+  }
+
+  .repair-list{
+    grid-template-columns:1fr;
+  }
+
+  .about-image img,
+  .repair-image img,
+  .why-image img{
+    height:350px;
+  }
+
+  .promo h2{
+    font-size:38px;
+  }
+
+  .promo h3{
+    font-size:20px;
+  }
+
+  .price{
+    font-size:28px;
+  }
+
+  .popup{
+    padding:35px 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE LOAD POPUP -->
+<div class="popup-overlay" id="techPopup">
+
+  <div class="popup">
+
+    <div class="popup-logo">T</div>
+
+    <div class="section-label">
+      Website Concept
+    </div>
+
+    <h2>Sample Website Concept</h2>
+
+    <p>
+      This sample website concept has been created by
+      <strong>Technizen Solutions</strong>.
+    </p>
+
+    <p>
+      This demonstration shows how a professional online presence
+      could be designed for a local Australian technology business.
+    </p>
+
+    <p>
+      All rights reserved to Technizen Solutions.
+      Visit <strong>technizen.com.au</strong> for website solutions.
+    </p>
+
+    <p>
+      <strong>Technizen WhatsApp: +61 3 4236 1236</strong>
+    </p>
+
+    <a
+      href="#home"
+      class="popup-btn"
+      onclick="closePopup()">
+      Continue to Website
+    </a>
+
+  </div>
+
+</div>
+
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+  <div class="container topbar-inner">
+
+    <div>
+      Computer Services · IT Support · Repairs
+    </div>
+
+    <div class="right">
+      East Innisfail ·
+      <a href="tel:+61406115424">
+        0406 115 424
+      </a>
+    </div>
+
+  </div>
+
+</div>
+
+
+<!-- NAV -->
+<nav>
+
+  <div class="container nav-inner">
+
+    <a href="#home" class="logo">
+
+      <div class="logo-icon">
+        IT
+      </div>
+
+      <div class="logo-text">
+
+        <strong>
+          Innisfail Technology
+        </strong>
+
+        <span>
+          Computer Services
+        </span>
+
+      </div>
+
+    </a>
+
+
+    <div class="nav-links">
+
+      <a href="#about">About</a>
+
+      <a href="#services">Services</a>
+
+      <a href="#repairs">Repairs</a>
+
+      <a href="#contact">Contact</a>
+
+      <a
+        href="https://wa.me/61342361236"
+        class="nav-call">
+        Get In Touch
+      </a>
+
+    </div>
+
+  </div>
+
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+  <div class="container">
+
+    <div class="hero-content">
+
+      <div class="eyebrow">
+        Local Computer Services · Innisfail
+      </div>
+
+      <h1>
+        Technology that
+        <span>works for you.</span>
+      </h1>
+
+      <p>
+        Reliable computer services, technical support and practical
+        technology solutions for homes, small businesses and everyday users.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#services" class="btn btn-primary">
+          Explore Services
+        </a>
+
+        <a href="#contact" class="btn btn-outline">
+          Contact Us
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- TRUST -->
+<section class="trust">
+
+  <div class="container trust-grid">
+
+    <div class="trust-item">
+      <strong>Computer Support</strong>
+      <span>Practical technology assistance</span>
+    </div>
+
+    <div class="trust-item">
+      <strong>Repairs & Troubleshooting</strong>
+      <span>Diagnose and resolve common issues</span>
+    </div>
+
+    <div class="trust-item">
+      <strong>Local Service</strong>
+      <span>Serving the Innisfail area</span>
+    </div>
+
+    <div class="trust-item">
+      <strong>Friendly Assistance</strong>
+      <span>Technology without the jargon</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+  <div class="container about-grid">
+
+    <div>
+
+      <div class="section-label">
+        About Innisfail Technology
+      </div>
+
+      <h2>
+        Making technology a little easier.
+      </h2>
+
+      <p>
+        Computers and technology should make life easier — not
+        create another problem to solve.
+      </p>
+
+      <p>
+        Innisfail Technology provides practical computer services
+        for people who need help getting their technology working,
+        connected and performing properly.
+      </p>
+
+      <p>
+        From everyday computer problems to technical assistance,
+        the focus is on straightforward solutions and dependable service.
+      </p>
+
+      <a
+        href="https://wa.me/61342361236"
+        class="btn btn-primary"
+        style="margin-top:12px;">
+        Enquire About A Service
+      </a>
+
+    </div>
+
+
+    <div class="about-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1200&q=85"
+        alt="Computer technology workspace">
+
+      <div class="about-badge">
+
+        <strong>Local Technology Support</strong>
+
+        <span>
+          East Innisfail · Queensland
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="services" id="services">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <div class="section-label">
+        What We Do
+      </div>
+
+      <h2>
+        Computer & Technology Services
+      </h2>
+
+      <p>
+        Practical support for the technology you rely on every day.
+      </p>
+
+    </div>
+
+
+    <div class="services-grid">
+
+      <article class="service">
+
+        <div class="service-icon">⌘</div>
+
+        <h3>Computer Support</h3>
+
+        <p>
+          Assistance with everyday computer problems,
+          settings, software and technical issues.
+        </p>
+
+      </article>
+
+
+      <article class="service">
+
+        <div class="service-icon">⚙</div>
+
+        <h3>Computer Repairs</h3>
+
+        <p>
+          Troubleshooting and repair assistance to help
+          get your computer back into working condition.
+        </p>
+
+      </article>
+
+
+      <article class="service">
+
+        <div class="service-icon">▣</div>
+
+        <h3>Device Setup</h3>
+
+        <p>
+          Help setting up computers, peripherals,
+          software and everyday technology.
+        </p>
+
+      </article>
+
+
+      <article class="service">
+
+        <div class="service-icon">◉</div>
+
+        <h3>Performance Issues</h3>
+
+        <p>
+          Help identify common causes of slow computers,
+          crashes and frustrating performance problems.
+        </p>
+
+      </article>
+
+
+      <article class="service">
+
+        <div class="service-icon">⌁</div>
+
+        <h3>Connectivity Support</h3>
+
+        <p>
+          Assistance with connecting devices and resolving
+          common connectivity problems.
+        </p>
+
+      </article>
+
+
+      <article class="service">
+
+        <div class="service-icon">+</div>
+
+        <h3>Technical Assistance</h3>
+
+        <p>
+          Friendly technology assistance for users who simply
+          need someone to help make things work.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- REPAIR -->
+<section class="repair" id="repairs">
+
+  <div class="container repair-grid">
+
+    <div>
+
+      <div class="section-label">
+        Computer Repairs
+      </div>
+
+      <h2>
+        When your computer stops cooperating.
+      </h2>
+
+      <p>
+        Slow performance, software problems, connectivity issues
+        and unexpected computer trouble can interrupt work and everyday life.
+      </p>
+
+      <p>
+        Get practical assistance to identify the issue and work
+        towards a reliable solution.
+      </p>
+
+
+      <div class="repair-list">
+
+        <div>Slow Computer</div>
+        <div>Software Problems</div>
+        <div>System Troubleshooting</div>
+        <div>Device Setup</div>
+        <div>Connectivity Issues</div>
+        <div>General IT Assistance</div>
+
+      </div>
+
+
+      <a
+        href="https://wa.me/61342361236"
+        class="btn btn-primary">
+        Discuss Your Problem
+      </a>
+
+    </div>
+
+
+    <div class="repair-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?auto=format&fit=crop&w=1200&q=85"
+        alt="Computer repair and technical support">
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROCESS -->
+<section class="process">
+
+  <div class="container">
+
+    <div class="heading">
+
+      <div class="section-label">
+        Simple Process
+      </div>
+
+      <h2>
+        Technology support without the confusion.
+      </h2>
+
+      <p>
+        A straightforward approach to solving everyday technology problems.
+      </p>
+
+    </div>
+
+
+    <div class="process-grid">
+
+      <div class="process-card">
+
+        <div class="process-number">
+          STEP 01
+        </div>
+
+        <h3>Tell Us The Problem</h3>
+
+        <p>
+          Explain what's happening with your computer or technology.
+        </p>
+
+      </div>
+
+
+      <div class="process-card">
+
+        <div class="process-number">
+          STEP 02
+        </div>
+
+        <h3>Understand The Issue</h3>
+
+        <p>
+          Identify the likely cause and determine what assistance is required.
+        </p>
+
+      </div>
+
+
+      <div class="process-card">
+
+        <div class="process-number">
+          STEP 03
+        </div>
+
+        <h3>Work On A Solution</h3>
+
+        <p>
+          Apply practical troubleshooting and technical solutions.
+        </p>
+
+      </div>
+
+
+      <div class="process-card">
+
+        <div class="process-number">
+          STEP 04
+        </div>
+
+        <h3>Get Back To Work</h3>
+
+        <p>
+          The goal is simple — get your technology working properly again.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- WHY -->
+<section class="why">
+
+  <div class="container why-grid">
+
+    <div>
+
+      <div class="section-label">
+        The Difference
+      </div>
+
+      <h2>
+        Technology help that speaks your language.
+      </h2>
+
+      <div class="why-list">
+
+        <div class="why-item">
+
+          <div class="check">✓</div>
+
+          <div>
+            <strong>Practical Solutions</strong>
+            <span>
+              Focus on solving the actual problem rather than making technology complicated.
+            </span>
+          </div>
+
+        </div>
+
+
+        <div class="why-item">
+
+          <div class="check">✓</div>
+
+          <div>
+            <strong>Local Service</strong>
+            <span>
+              Technology assistance for the Innisfail community.
+            </span>
+          </div>
+
+        </div>
+
+
+        <div class="why-item">
+
+          <div class="check">✓</div>
+
+          <div>
+            <strong>Clear Communication</strong>
+            <span>
+              Straightforward explanations without unnecessary technical jargon.
+            </span>
+          </div>
+
+        </div>
+
+
+        <div class="why-item">
+
+          <div class="check">✓</div>
+
+          <div>
+            <strong>Everyday Technology</strong>
+            <span>
+              Support for the devices and systems people actually use every day.
+            </span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="why-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=1100&q=85"
+        alt="Modern computer setup">
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+  <div class="container">
+
+    <div class="section-label">
+      Need Technology Help?
+    </div>
+
+    <h2>
+      Let's get your technology working properly.
+    </h2>
+
+    <p>
+      If you're experiencing a computer problem or need assistance
+      with your technology, get in touch to discuss what you need.
+    </p>
+
+    <a
+      href="https://wa.me/61342361236"
+      class="btn btn-primary">
+      Start An Enquiry
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+  <div class="container contact-grid">
+
+    <div>
+
+      <div class="section-label">
+        Contact
+      </div>
+
+      <h2>
+        Find Innisfail Technology.
+      </h2>
+
+      <p style="color:var(--muted);">
+        Located in East Innisfail, Queensland.
+        Get in touch for computer services and technology assistance.
+      </p>
+
+
+      <div class="contact-info">
+
+        <div class="contact-item">
+
+          <div class="contact-icon">⌂</div>
+
+          <div>
+
+            <strong>Address</strong>
+
+            <span>
+              7 Vandeleur Cl, East Innisfail QLD 4860, Australia
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <div class="contact-icon">☎</div>
+
+          <div>
+
+            <strong>Phone</strong>
+
+            <span>
+              <a href="tel:+61406115424">
+                0406 115 424
+              </a>
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+          <div class="contact-icon">◎</div>
+
+          <div>
+
+            <strong>Area</strong>
+
+            <span>
+              East Innisfail · Queensland
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <br>
+
+      <a
+        href="https://www.google.com/maps/place/Innisfail+Technology/@-17.5383067,146.0375623,17z"
+        target="_blank"
+        class="btn"
+        style="background:var(--navy);color:white;">
+        Get Directions
+      </a>
+
+    </div>
+
+
+    <div class="map">
+
+      <iframe
+        src="https://www.google.com/maps?q=Innisfail+Technology,+7+Vandeleur+Cl,+East+Innisfail+QLD+4860&output=embed"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- TECHNIZEN PROMO -->
+<section class="promo">
+
+  <div class="promo-inner">
+
+    <div class="promo-tag">
+      Website Solution For Australian Businesses
+    </div>
+
+    <h2>
+      LOVE THIS WEBSITE?
+    </h2>
+
+    <h3>
+      We Can Build A Similar Or Even Better Website For You.
+    </h3>
+
+    <p>
+      Give your business a professional online presence with
+      a custom website and your own domain such as
+      <strong>yourbusiness.com.au</strong>.
+    </p>
+
+    <div class="price">
+      Single page site starting A$299 for first year
+      <small>
+        Renewal 60% OFF
+      </small>
+    </div>
+
+    <p>
+      ✓ Own domain &nbsp; · &nbsp;
+      ✓ Brand protection &nbsp; · &nbsp;
+      ✓ 24x7 availability
+      <br>
+      ✓ Booking & enquiry management &nbsp; · &nbsp;
+      ✓ Organic traffic & visibility
+      <br>
+      ✓ Professional credibility &nbsp; · &nbsp;
+      ✓ Mobile-friendly design
+      <br>
+      ✓ More enquiries
+    </p>
+
+
+    <div class="promo-buttons">
+
+      <a
+        href="https://wa.me/61342361236"
+        class="promo-btn">
+        BUILD MY WEBSITE
+      </a>
+
+      <a
+        href="https://technizen.com.au/pay299"
+        class="promo-btn secondary">
+        Get this template
+      </a>
+
+      <a
+        href="https://technizen.com.au/promo"
+        class="promo-btn secondary">
+        Browse other templates
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="container footer-main">
+
+    <div>
+
+      <h3>
+        Innisfail Technology
+      </h3>
+
+      <p>
+        Computer services and practical technology assistance
+        for homes, users and businesses in the Innisfail area.
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <h3>
+        Location
+      </h3>
+
+      <p>
+        7 Vandeleur Cl<br>
+        East Innisfail QLD 4860<br>
+        Australia
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <h3>
+        Contact
+      </h3>
+
+      <p>
+        <a href="tel:+61406115424">
+          0406 115 424
+        </a>
+
+        <br><br>
+
+        East Innisfail<br>
+        Queensland
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <div class="footer-bottom" id="7lbpme">
+
+    This sample website was developed by
+    <a href="https://technizen.in/">Technizen Solutions</a>.
+
+    <br><br>
+
+    Want a website like this for your business?
+    Contact Technizen Solutions.
+
+    <br><br>
+
+    © 2026 Technizen Solutions · Sample Website Concept
+
+  </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+<a
+  href="https://wa.me/61342361236"
+  class="whatsapp"
+  aria-label="Contact Technizen Solutions on WhatsApp">
+  ☎
+</a>
+
+
+<script>
+function closePopup(){
+  document.getElementById("techPopup").style.display="none";
+}
+
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"){
+    closePopup();
+  }
+});
+</script>
+
+</body>
+</html>
